@@ -1,0 +1,93 @@
+.page {
+  min-height: 100vh;
+}
+
+.topBar {
+  border-bottom: 1px solid var(--line);
+  background: var(--ink-900);
+}
+
+.topBarInner {
+  padding-block: var(--sp-4);
+}
+
+.backLink {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+
+.backLink:hover {
+  color: var(--signal);
+}
+
+.header {
+  padding-block: clamp(var(--sp-7), 6vw, var(--sp-8));
+  max-width: 620px;
+}
+
+.title {
+  margin-top: var(--sp-3);
+  font-size: var(--fs-h1);
+}
+
+.intro {
+  margin-top: var(--sp-4);
+  color: var(--paper-dim);
+  font-size: var(--fs-body-lg);
+}
+
+.projectSection {
+  padding-block: var(--sp-7);
+  border-top: 1px solid var(--line);
+}
+
+.projectHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-5);
+}
+
+.projectTitle {
+  font-size: var(--fs-h2);
+}
+
+.projectLink {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--signal);
+}
+
+.projectLink:hover {
+  text-decoration: underline;
+}
+
+.notDocumented {
+  margin-top: var(--sp-7);
+  padding: var(--sp-5);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-9);
+}
+
+.notDocumentedLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--slate-status);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.notDocumented p {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}

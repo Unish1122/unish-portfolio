@@ -1,0 +1,44 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Next.js build output ──────────────────────────────────────────────────────
+.next/
+out/
+
+# ── Other build/dist output ───────────────────────────────────────────────────
+dist/
+build/
+coverage/
+
+# ── TypeScript incremental build cache ───────────────────────────────────────
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# ── Environment files ─────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── OS artifacts ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor/IDE ────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── AI agent artifacts ────────────────────────────────────────────────────────
+# AGENTS.md is kept — Next.js regenerates it; committing keeps the tree clean.
+# The files below are excluded: AI-generated artifacts not part of source.
+CLAUDE.md
+ARCHITECTURE_ANALYSIS.md

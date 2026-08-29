@@ -1,0 +1,113 @@
+.wrap {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, var(--ink-900), var(--ink-950));
+  padding: var(--sp-6);
+}
+
+.flowScroll {
+  overflow-x: auto;
+  padding-block: var(--sp-3);
+  scrollbar-width: thin;
+}
+
+.flow {
+  display: flex;
+  align-items: center;
+  min-width: max-content;
+}
+
+.stageWrap {
+  display: flex;
+  align-items: center;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 168px;
+  max-width: 200px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--ink-800);
+  padding: var(--sp-4);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.stage:hover {
+  border-color: var(--signal-line);
+}
+
+.stageIndex {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--signal);
+  letter-spacing: 0.06em;
+}
+
+.stageLabel {
+  font-size: var(--fs-sm);
+  color: var(--paper-dim);
+  line-height: 1.45;
+}
+
+.arrow {
+  color: var(--line-strong);
+  padding-inline: var(--sp-2);
+  flex-shrink: 0;
+}
+
+.layers {
+  margin-top: var(--sp-6);
+  padding-top: var(--sp-6);
+  border-top: 1px dashed var(--line);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-6);
+}
+
+@media (min-width: 640px) {
+  .layers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.layer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.layerLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.layerList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.layerList li {
+  position: relative;
+  padding-left: var(--sp-5);
+  font-size: var(--fs-sm);
+  color: var(--paper-dim);
+  line-height: 1.55;
+}
+
+.layerList li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--amber);
+}

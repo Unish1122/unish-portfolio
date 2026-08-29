@@ -1,0 +1,87 @@
+/* ============================================================
+   BUILD // UNISH — DESIGN TOKENS
+   Concept: "Schematic" — a systems-engineering draftsman's palette.
+   Ink-blue surfaces, hairline schematic rules, a single signal-blue
+   accent for interaction/state, amber reserved only for build status.
+   ============================================================ */
+
+:root {
+  /* ---- Color: surfaces ---- */
+  --ink-950: #0a0c10;
+  --ink-900: #10131a;
+  --ink-800: #171b24;
+  --ink-700: #1f2430;
+
+  /* ---- Color: lines ---- */
+  --line: #262c39;
+  --line-strong: #333b4c;
+
+  /* ---- Color: text ---- */
+  --paper: #e9ecf2;
+  --paper-dim: #b7bec9;
+  --muted: #7c8494;
+  --muted-dim: #838b99;
+
+  /* ---- Color: accents ----
+     signal = interaction, links, active states, the pipeline trace
+     amber  = reserved ONLY for "shipped/production" status
+     slate  = reserved ONLY for "planned/in-progress" status          */
+  --signal: #5b8def;
+  --signal-soft: rgba(91, 141, 239, 0.14);
+  --signal-line: rgba(91, 141, 239, 0.35);
+  --amber: #e0a552;
+  --amber-soft: rgba(224, 165, 82, 0.14);
+  --slate-status: #7c8494;
+  --slate-status-soft: rgba(124, 132, 148, 0.14);
+
+  /* ---- Type families ---- */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* ---- Type scale (fluid) ---- */
+  --fs-hero: clamp(2.6rem, 5.4vw + 1rem, 5.4rem);
+  --fs-h1: clamp(2rem, 3vw + 1rem, 3.2rem);
+  --fs-h2: clamp(1.5rem, 1.6vw + 1rem, 2.1rem);
+  --fs-h3: clamp(1.15rem, 0.8vw + 1rem, 1.4rem);
+  --fs-body-lg: clamp(1.05rem, 0.3vw + 1rem, 1.2rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+  --fs-label: 0.78rem;
+
+  /* ---- Spacing (8pt-ish scale) ---- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --sp-9: 6.5rem;
+  --sp-10: 9rem;
+
+  /* ---- Layout ---- */
+  --content-max: 1180px;
+  --content-pad: clamp(1.25rem, 4vw, 3rem);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-med: 380ms;
+  --dur-slow: 900ms;
+
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --dur-slow: 0ms;
+  }
+}

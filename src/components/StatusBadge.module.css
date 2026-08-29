@@ -1,0 +1,38 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.03em;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.shipped {
+  color: var(--amber);
+  background: var(--amber-soft);
+  border-color: rgba(224, 165, 82, 0.3);
+}
+
+.shipped .dot {
+  background: var(--amber);
+}
+
+.planned {
+  color: var(--slate-status);
+  background: var(--slate-status-soft);
+  border-color: var(--line-strong);
+}
+
+.planned .dot {
+  background: var(--slate-status);
+  box-shadow: none;
+}

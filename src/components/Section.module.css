@@ -1,0 +1,21 @@
+.section {
+  padding-block: clamp(var(--sp-8), 9vw, var(--sp-9));
+  border-bottom: 1px solid var(--line);
+}
+
+.head {
+  max-width: 640px;
+  margin-bottom: var(--sp-8);
+}
+
+.title {
+  margin-top: var(--sp-3);
+  font-size: var(--fs-h1);
+}
+
+.intro {
+  margin-top: var(--sp-4);
+  color: var(--paper-dim);
+  font-size: var(--fs-body-lg);
+  max-width: 560px;
+}

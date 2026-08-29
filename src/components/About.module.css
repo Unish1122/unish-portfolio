@@ -1,0 +1,49 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-8);
+}
+
+@media (min-width: 860px) {
+  .grid {
+    grid-template-columns: 1.3fr 1fr;
+  }
+}
+
+.summary {
+  font-size: var(--fs-body-lg);
+  color: var(--paper-dim);
+  max-width: 60ch;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  border-left: 1px solid var(--line);
+  padding-left: var(--sp-6);
+}
+
+.factBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.factLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.factValue {
+  font-size: var(--fs-body);
+  color: var(--paper);
+}
+
+.factSub {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}

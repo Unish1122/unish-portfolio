@@ -1,0 +1,193 @@
+.checking {
+  min-height: 60vh;
+}
+
+.wrap {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.canvasArea {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.canvasLoading {
+  position: absolute;
+  inset: 0;
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--content-pad);
+  padding-bottom: clamp(var(--sp-6), 5vw, var(--sp-8));
+  pointer-events: none;
+}
+
+.panel {
+  pointer-events: auto;
+  max-width: 480px;
+  background: rgba(16, 19, 26, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--sp-6);
+  margin-bottom: var(--sp-6);
+}
+
+.stageIndex {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--signal);
+  letter-spacing: 0.06em;
+}
+
+.stageTitle {
+  margin-top: var(--sp-2);
+  font-size: var(--fs-h2);
+}
+
+.stageBlurb {
+  margin-top: var(--sp-3);
+  font-size: var(--fs-sm);
+  color: var(--paper-dim);
+  line-height: 1.65;
+}
+
+.chips {
+  margin-top: var(--sp-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.chip {
+  font-size: 0.7rem;
+  color: var(--paper-dim);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--sp-2);
+  background: var(--ink-900);
+}
+
+.controls {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  flex-wrap: wrap;
+}
+
+.navBtn {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--paper-dim);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-3) var(--sp-4);
+  min-height: 44px;
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+
+.navBtn:hover:not(:disabled) {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.navBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.dots {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.dot {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.dot::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line-strong);
+  transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+
+.dotDone::after {
+  background: var(--signal-line);
+  transform: scale(1.1);
+}
+
+.dotActive::after {
+  background: var(--signal);
+  transform: scale(1.4);
+}
+
+.exitLink {
+  pointer-events: auto;
+  align-self: flex-start;
+  margin-top: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.exitLink:hover {
+  color: var(--paper);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Phase 4 — progress track between Prev/Next buttons */
+.progressTrack {
+  flex: 1;
+  height: 2px;
+  background: var(--line-strong);
+  border-radius: 1px;
+  overflow: hidden;
+  min-width: 40px;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--signal);
+  border-radius: 1px;
+  transition: width var(--dur-med) var(--ease-out);
+}
+
+/* Phase 5 — journey phase label above stage counter */
+.phaseLabel {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: var(--sp-2);
+}

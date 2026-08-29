@@ -1,0 +1,125 @@
+.coreGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-6);
+}
+
+@media (min-width: 700px) {
+  .coreGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .coreGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.groupLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--muted-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.chip {
+  font-size: var(--fs-sm);
+  color: var(--paper-dim);
+  border: 1px solid var(--line);
+  background: var(--ink-900);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-1) var(--sp-3);
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+
+.chip:hover {
+  border-color: var(--signal-line);
+  color: var(--paper);
+}
+
+.chipAmber {
+  border-color: rgba(224, 165, 82, 0.3);
+  color: var(--amber);
+}
+
+.chipMuted {
+  color: var(--muted);
+  border-style: dashed;
+}
+
+.divider {
+  height: 1px;
+  background: var(--line);
+  margin-block: var(--sp-8);
+}
+
+.secondaryGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-7);
+}
+
+@media (min-width: 780px) {
+  .secondaryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.secondaryBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.secondaryLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--paper);
+  font-weight: 500;
+}
+
+.secondaryNote {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  max-width: 46ch;
+}
+
+.exerciseList {
+  margin-top: var(--sp-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  border-top: 1px dashed var(--line);
+  padding-top: var(--sp-3);
+}
+
+.exerciseList li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  font-size: var(--fs-xs);
+}
+
+.exerciseTitle {
+  color: var(--paper-dim);
+}
+
+.exerciseStack {
+  font-family: var(--font-mono);
+  color: var(--muted-dim);
+  white-space: nowrap;
+}
